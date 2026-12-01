@@ -3,8 +3,8 @@ class Lcode < Formula
 
   desc "Local-first terminal coding agent powered by open-weight models via Ollama"
   homepage "https://nasser1941.github.io/lcode/"
-  url "https://files.pythonhosted.org/packages/90/c5/06f50d70805e10c9964524b60c25ac15af926cf9581b01e6a94579c779ef/lcode_cli-0.67.0.tar.gz"
-  sha256 "aad6f46e401ced312c6d7f657a993a87ffb14a080a7bbe15d90a7de37ed4597c"
+  url "https://files.pythonhosted.org/packages/be/f8/44284d4684b373067ccf9db3d64e6439d547f33cd01d608cc47110192c3a/lcode_cli-0.68.0.tar.gz"
+  sha256 "e230f7cf1493c033c56d8d73a1ade13861e56334bac6b47cbffe3d92f90a0602"
   license "MIT"
 
   depends_on "certifi"
